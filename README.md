@@ -19,4 +19,4 @@ A basic calculator built using Python.
 4. View the result.
 
 ## Author
-Nandini Kumari
+Nandini Poddar
